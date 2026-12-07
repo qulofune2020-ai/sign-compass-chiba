@@ -1,0 +1,163 @@
+# npm run 取得 が書く。手で直さない
+取得:
+  - id: 千葉県_屋外広告物_申請窓口
+    url: https://www.pref.chiba.lg.jp/kouen/kisei/kyokashinsei.html
+    最終更新: Fri, 20 Nov 2026 20:28:57 GMT
+    状態: 取得済み
+    ファイル: 千葉県_屋外広告物_申請窓口.html
+    取得日: 2026-12-07
+    sha256: 582e4f1c1c7c4746a371da38ee2eec5c173a2fe9acba36fe41b85133f38da5be
+    サイズ: 31387
+    形式: html
+  - id: 千葉県_屋外広告物_しおり
+    url: https://www.pref.chiba.lg.jp/kouen/kisei/documents/r710shiori.pdf
+    最終更新: Mon, 20 Oct 2025 00:54:37 GMT
+    状態: 取得済み
+    ファイル: 千葉県_屋外広告物_しおり.pdf
+    取得日: 2026-12-07
+    sha256: bbd4207668f8856d9b7bf3aad9a4b99b1cb8ff1b259ae361365794f05f9956b1
+    サイズ: 1332191
+    形式: pdf
+    ページ数: 12
+  - id: 千葉県_屋外広告物_更新申請書
+    url: https://www.pref.chiba.lg.jp/kouen/tetsuzuki/300/18130-008.html
+    最終更新: Fri, 20 Nov 2026 23:07:37 GMT
+    状態: 取得済み
+    ファイル: 千葉県_屋外広告物_更新申請書.html
+    取得日: 2026-12-07
+    sha256: 9f3d0b25b1177f3a40c1cf49bf6d1a743446869c8fac9bf9903c17bcd066da39
+    サイズ: 24054
+    形式: html
+  - id: 千葉県流山市_広告物_手続き
+    url: https://www.city.nagareyama.chiba.jp/information/1007116/1007365/1019404/1021058.html
+    最終更新: Sun, 06 Dec 2026 22:13:59 GMT
+    状態: 取得済み
+    ファイル: 千葉県流山市_広告物_手続き.html
+    取得日: 2026-12-07
+    sha256: f55d69a60a8065c5fa352e61a4e612065d8da12e9dec24483c1af3feda70a314
+    サイズ: 35775
+    形式: html
+  - id: 千葉県流山市_広告物_規制
+    url: https://www.city.nagareyama.chiba.jp/information/1007116/1007365/1019404/1021851.html
+    最終更新: Sun, 06 Dec 2026 22:13:59 GMT
+    状態: 取得済み
+    ファイル: 千葉県流山市_広告物_規制.html
+    取得日: 2026-12-07
+    sha256: c09d071b0a122a3826ec40a88e558d93f859190fb51a3485e4232990826cf292
+    サイズ: 27091
+    形式: html
+  - id: 千葉県流山市_広告物_質疑応答集
+    url: https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/022/809/situgioutou20230607.pdf
+    最終更新: Tue, 06 Jun 2023 04:15:18 GMT
+    状態: 取得済み
+    ファイル: 千葉県流山市_広告物_質疑応答集.pdf
+    取得日: 2026-12-07
+    sha256: 9665155fce6110b60befe16344b72b8eda3dbcb73b6de61ae56f03cbbb7a76c4
+    サイズ: 1852078
+    形式: pdf
+    ページ数: 77
+  - id: 千葉県_屋外広告物_点検義務化
+    url: https://www.pref.chiba.lg.jp/kouen/kisei/jourei/tenken.html
+    最終更新: Sat, 21 Nov 2026 12:42:39 GMT
+    状態: 取得済み
+    ファイル: 千葉県_屋外広告物_点検義務化.html
+    取得日: 2026-12-07
+    sha256: f878f3833f858ee6a40c257deb98317b3b6ba5512a8a7229934a1e839ed89f7d
+    サイズ: 28250
+    形式: html
+  - id: 千葉県_屋外広告物_条例
+    url: https://www.pref.chiba.lg.jp/kouen/kisei/jourei/documents/jourei.pdf
+    最終更新: Thu, 05 Nov 2026 15:00:10 GMT
+    状態: 取得済み
+    ファイル: 千葉県_屋外広告物_条例.pdf
+    取得日: 2026-12-07
+    sha256: 5efa66745ceebbc25c5e50bf378d3c03bc90d63cb81c73df171df170fd09570b
+    サイズ: 361498
+    形式: pdf
+    ページ数: 21
+  - id: 千葉県_屋外広告物_施行規則
+    url: https://www.pref.chiba.lg.jp/kouen/kisei/jourei/documents/kisoku.pdf
+    最終更新: Thu, 05 Nov 2026 15:00:10 GMT
+    状態: 取得済み
+    ファイル: 千葉県_屋外広告物_施行規則.pdf
+    取得日: 2026-12-07
+    sha256: 7a9bbe43fcf0ca46c2172ebabc314e49039704f6aecf978e189abb0d521d35a7
+    サイズ: 214629
+    形式: pdf
+    ページ数: 11
+  - id: 千葉県千葉市_屋外広告物_条例
+    url: https://www1.g-reiki.net/chiba/reiki_honbun/g002RG00000599.html
+    状態: 取れない
+    理由: HTTP 403
+    試した日: 2026-12-07
+  - id: 千葉県千葉市_屋外広告物_施行規則
+    url: https://www1.g-reiki.net/chiba/reiki_honbun/g002RG00000600.html
+    状態: 取れない
+    理由: HTTP 403
+    試した日: 2026-12-07
+  - id: 千葉県千葉市_屋外広告物_手続き
+    url: https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/okugai_shinsei2.html
+    最終更新: Fri, 19 Jun 2026 13:00:07 GMT
+    状態: 取得済み
+    ファイル: 千葉県千葉市_屋外広告物_手続き.html
+    取得日: 2026-12-07
+    sha256: 0930ec7670997f3a9e7cebff6662472f4beec87b8cc5ba05778232693b94216b
+    サイズ: 28896
+    形式: html
+  - id: 千葉県船橋市_屋外広告物_条例
+    url: https://www.city.funabashi.lg.jp/machi/keikan/005/p012832_d/fil/jyourei.pdf
+    最終更新: Sun, 06 Dec 2026 15:13:12 GMT
+    状態: 取得済み
+    ファイル: 千葉県船橋市_屋外広告物_条例.pdf
+    取得日: 2026-12-07
+    sha256: 0b4699cf9090d746f3d809f68d9c1869f17d8bb5268d3df22b9966858f88a8f0
+    サイズ: 544333
+    形式: pdf
+    ページ数: 20
+  - id: 千葉県船橋市_屋外広告物_施行規則
+    url: https://www.city.funabashi.lg.jp/machi/keikan/005/p012832_d/fil/kisoku.pdf
+    最終更新: Sun, 06 Dec 2026 15:13:12 GMT
+    状態: 取得済み
+    ファイル: 千葉県船橋市_屋外広告物_施行規則.pdf
+    取得日: 2026-12-07
+    sha256: ea19c4989e2e37722a8f7ac3adda9daf6a1e8ad30a18aba8b83dfa171076391b
+    サイズ: 469428
+    形式: pdf
+    ページ数: 20
+  - id: 千葉県船橋市_屋外広告物_規制の概要
+    url: https://www.city.funabashi.lg.jp/machi/keikan/005/p012832.html
+    最終更新: Sun, 06 Dec 2026 15:13:12 GMT
+    状態: 取得済み
+    ファイル: 千葉県船橋市_屋外広告物_規制の概要.html
+    取得日: 2026-12-07
+    sha256: bf5db0cc426c6b3bb09fcb4fa6e8272fe60b9f65d547beecdd219716c2080d0f
+    サイズ: 28816
+    形式: html
+  - id: 千葉県船橋市_屋外広告物_申請の流れ
+    url: https://www.city.funabashi.lg.jp/machi/keikan/005/p000212.html
+    最終更新: Sun, 06 Dec 2026 15:06:28 GMT
+    状態: 取得済み
+    ファイル: 千葉県船橋市_屋外広告物_申請の流れ.html
+    取得日: 2026-12-07
+    sha256: 4715c15a56d8b410859a867cc2d662e791d664d10a2b82a6c2e35c57b673d8eb
+    サイズ: 38048
+    形式: html
+  - id: 千葉県柏市_屋外広告物_手続き
+    url: https://www.city.kashiwa.lg.jp/dorosomu/shiseijoho/keikaku/shigoto/kaihatsu/douro/okugaikokokubutsu.html
+    最終更新: Wed, 10 Jun 2026 09:36:36 GMT
+    状態: 取得済み
+    ファイル: 千葉県柏市_屋外広告物_手続き.html
+    取得日: 2026-12-07
+    sha256: 1785ff30ea61f26d52f054339817f2256ad29592a2967e659ee0cef1e550bceb
+    サイズ: 17593
+    形式: html
+  - id: 千葉県柏市_屋外広告物_しおり
+    url: https://www.city.kashiwa.lg.jp/documents/4604/202604okugaikoukokubutujoureinosiori_2.pdf
+    最終更新: Mon, 20 Apr 2026 09:00:08 GMT
+    状態: 取得済み
+    ファイル: 千葉県柏市_屋外広告物_しおり.pdf
+    取得日: 2026-12-07
+    sha256: 65fc734e51d6d06c34c60a249a6718ce959008a90054f1ea2f897ae76fc34bc8
+    サイズ: 2244446
+    形式: pdf
+    ページ数: 8

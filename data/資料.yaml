@@ -1,0 +1,23 @@
+# 取得する資料の一覧（URLだけ。本体はリポジトリに置かない）
+# 種別：条例・規則・告示・しおり・ガイドライン・FAQ・一覧・手引き・ページ
+# id は「都道府県または市区町村の名前_屋外広告物_種別」（例：広島県福山市_屋外広告物_条例）
+
+資料:
+  # ---- 千葉県（千葉県屋外広告物条例） ----
+  - {id: 千葉県_屋外広告物_申請窓口, 自治体: 千葉県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.chiba.lg.jp/kouen/kisei/kyokashinsei.html", メモ: "屋外広告物の許可申請窓口"}
+  - {id: 千葉県_屋外広告物_しおり, 自治体: 千葉県, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.pref.chiba.lg.jp/kouen/kisei/documents/r710shiori.pdf", メモ: "屋外広告物のしおり（令和7年10月）"}
+  - {id: 千葉県_屋外広告物_更新申請書, 自治体: 千葉県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.chiba.lg.jp/kouen/tetsuzuki/300/18130-008.html", メモ: "表示（設置）許可更新申請書（第四号様式）"}
+  # ---- 千葉県流山市（流山市広告物条例） ----
+  - {id: 千葉県流山市_広告物_手続き, 自治体: 千葉県流山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.nagareyama.chiba.jp/information/1007116/1007365/1019404/1021058.html", メモ: "流山市広告物条例の手続き・様式"}
+  - {id: 千葉県流山市_広告物_規制, 自治体: 千葉県流山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.nagareyama.chiba.jp/information/1007116/1007365/1019404/1021851.html", メモ: "流山市広告物条例の規制について"}
+  - {id: 千葉県流山市_広告物_質疑応答集, 自治体: 千葉県流山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/022/809/situgioutou20230607.pdf", メモ: "流山市広告物条例 質疑応答集（令和5年6月7日 第3次改訂）"}
+  - {id: 千葉県_屋外広告物_点検義務化, 自治体: 千葉県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.chiba.lg.jp/kouen/kisei/jourei/tenken.html", メモ: "令和9年4月1日からの安全点検の義務化（県のページ）"}
+  - {id: 千葉県_屋外広告物_条例, 自治体: 千葉県, 区分: 屋外広告物, 種別: 条例, 最初の版で読む: true, url: "https://www.pref.chiba.lg.jp/kouen/kisei/jourei/documents/jourei.pdf", メモ: "千葉県屋外広告物条例（改正後）"}
+  - {id: 千葉県_屋外広告物_施行規則, 自治体: 千葉県, 区分: 屋外広告物, 種別: 規則, 最初の版で読む: true, url: "https://www.pref.chiba.lg.jp/kouen/kisei/jourei/documents/kisoku.pdf", メモ: "千葉県屋外広告物条例施行規則（改正後）"}
+  - {id: 千葉県千葉市_屋外広告物_手続き, 自治体: 千葉県千葉市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/okugai_shinsei2.html", メモ: "屋外広告物を設置する場合の手続き"}
+  - {id: 千葉県船橋市_屋外広告物_条例, 自治体: 千葉県船橋市, 区分: 屋外広告物, 種別: 条例, 最初の版で読む: true, url: "https://www.city.funabashi.lg.jp/machi/keikan/005/p012832_d/fil/jyourei.pdf", メモ: "船橋市屋外広告物条例（市掲載のPDF）"}
+  - {id: 千葉県船橋市_屋外広告物_施行規則, 自治体: 千葉県船橋市, 区分: 屋外広告物, 種別: 規則, 最初の版で読む: true, url: "https://www.city.funabashi.lg.jp/machi/keikan/005/p012832_d/fil/kisoku.pdf", メモ: "船橋市屋外広告物条例施行規則（市掲載のPDF）"}
+  - {id: 千葉県船橋市_屋外広告物_規制の概要, 自治体: 千葉県船橋市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.funabashi.lg.jp/machi/keikan/005/p012832.html", メモ: "船橋市屋外広告物条例による規制の概要"}
+  - {id: 千葉県船橋市_屋外広告物_申請の流れ, 自治体: 千葉県船橋市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.funabashi.lg.jp/machi/keikan/005/p000212.html", メモ: "屋外広告物許可申請の流れ"}
+  - {id: 千葉県柏市_屋外広告物_手続き, 自治体: 千葉県柏市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.kashiwa.lg.jp/dorosomu/shiseijoho/keikaku/shigoto/kaihatsu/douro/okugaikokokubutsu.html", メモ: "屋外広告物の設置や申請手続き"}
+  - {id: 千葉県柏市_屋外広告物_しおり, 自治体: 千葉県柏市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.kashiwa.lg.jp/documents/4604/202604okugaikoukokubutujoureinosiori_2.pdf", メモ: "柏市屋外広告物条例のしおり（令和8年4月版）"}
