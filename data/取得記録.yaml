@@ -85,16 +85,6 @@
     サイズ: 214629
     形式: pdf
     ページ数: 11
-  - id: 千葉県千葉市_屋外広告物_条例
-    url: https://www1.g-reiki.net/chiba/reiki_honbun/g002RG00000599.html
-    状態: 取れない
-    理由: HTTP 403
-    試した日: 2026-12-07
-  - id: 千葉県千葉市_屋外広告物_施行規則
-    url: https://www1.g-reiki.net/chiba/reiki_honbun/g002RG00000600.html
-    状態: 取れない
-    理由: HTTP 403
-    試した日: 2026-12-07
   - id: 千葉県千葉市_屋外広告物_手続き
     url: https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/okugai_shinsei2.html
     最終更新: Fri, 19 Jun 2026 13:00:07 GMT
@@ -161,3 +151,35 @@
     サイズ: 2244446
     形式: pdf
     ページ数: 8
+  - id: 千葉県千葉市_屋外広告物_条例
+    url: https://www1.g-reiki.net/chiba/reiki_honbun/g002RG00000599.html
+    状態: 手で保存
+    ファイル: 千葉県千葉市_屋外広告物_条例.html
+    取得日: 2026-12-07
+    sha256: 93088dcaf06e4474df4fc5bce1c582ce77a0a95dabd5dfbef714b97abb6b0c00
+    サイズ: 54469
+    形式: html
+  - id: 千葉県千葉市_屋外広告物_施行規則
+    url: https://www1.g-reiki.net/chiba/reiki_honbun/g002RG00000600.html
+    状態: 手で保存
+    ファイル: 千葉県千葉市_屋外広告物_施行規則.html
+    取得日: 2026-12-07
+    sha256: 877f1306edbcc963c427cf370b5933fd5882b66c7d9a1b50645955c507808400
+    サイズ: 52914
+    形式: html
+  - id: 千葉県柏市_屋外広告物_条例
+    url: http://krg018.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf
+    状態: 手で保存
+    ファイル: 千葉県柏市_屋外広告物_条例.html
+    取得日: 2026-12-07
+    sha256: c5f4db8f6c506f0939406d69eb01873ccd397c48344684ece2ca5dbdffa51b36
+    サイズ: 55570
+    形式: html
+  - id: 千葉県柏市_屋外広告物_施行規則
+    url: http://krg018.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf
+    状態: 手で保存
+    ファイル: 千葉県柏市_屋外広告物_施行規則.html
+    取得日: 2026-12-07
+    sha256: 064ccf318f7c0a32238fe6f7859a58ccdc3380c9ad6cd80e1bd5f2e02f629ba7
+    サイズ: 54490
+    形式: html
