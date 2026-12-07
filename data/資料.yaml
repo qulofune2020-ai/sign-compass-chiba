@@ -26,3 +26,6 @@
   - {id: 千葉県千葉市_屋外広告物_施行規則, 自治体: 千葉県千葉市, 区分: 屋外広告物, 種別: 規則, 最初の版で読む: true, url: "https://www1.g-reiki.net/chiba/reiki_honbun/g002RG00000600.html", メモ: "千葉市屋外広告物条例施行規則（例規集。附則は令和6年規則第13号まで）"}
   - {id: 千葉県柏市_屋外広告物_条例, 自治体: 千葉県柏市, 区分: 屋外広告物, 種別: 条例, 最初の版で読む: true, url: "http://krg018.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf", メモ: "柏市屋外広告物条例（市の例規集 Reiki-Base。URLは市のページが案内する検索システムの入口。条例名で検索。附則は平成24年条例第5号まで）"}
   - {id: 千葉県柏市_屋外広告物_施行規則, 自治体: 千葉県柏市, 区分: 屋外広告物, 種別: 規則, 最初の版で読む: true, url: "http://krg018.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf", メモ: "柏市屋外広告物条例施行規則（同上。附則は令和2年規則第70号まで）"}
+  # ---- 流山市の条例・施行規則（2026-12-07 追加。URLはペリーさんから） ----
+  - {id: 千葉県流山市_広告物_条例, 自治体: 千葉県流山市, 区分: 屋外広告物, 種別: 条例, 最初の版で読む: true, url: "https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/019/408/koukokubutuzyourei.pdf", メモ: "流山市広告物条例（市掲載のPDF）"}
+  - {id: 千葉県流山市_広告物_施行規則, 自治体: 千葉県流山市, 区分: 屋外広告物, 種別: 規則, 最初の版で読む: true, url: "https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/019/408/r9kisoku11.pdf", メモ: "流山市広告物条例施行規則（市掲載のPDF）"}
